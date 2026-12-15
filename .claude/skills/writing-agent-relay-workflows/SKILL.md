@@ -976,6 +976,10 @@ You write **one** workflow. The same `createPR` step opens a PR via your local `
 
 ### The minimal "open a PR" recipe
 
+For `AgentWorkforce/relay`, put the user-facing impact in the PR title. The
+Changelog workflow records the merge and regenerates `CHANGELOG.md`.
+Use the example below to commit a file that belongs to the PR itself, such as documentation.
+
 ```typescript
 import { workflow } from '@agent-relay/sdk/workflows';
 import { createGitHubStep } from '@agent-relay/sdk';
@@ -986,14 +990,9 @@ const BRANCH = `agent-relay/run-${Date.now()}`;
 async function runWorkflow() {
   await workflow('feature-x')
     // ... your real implementation, repair, review loops, and final acceptance ...
-    .step('write-marker', {
-      type: 'deterministic',
-      command: `echo "fix landed at $(date -u)" >> CHANGELOG.md`,
-    })
 
     // Branch off main on the remote.
     .step('create-branch', createGitHubStep({
-      dependsOn: ['write-marker'],
       action: 'createBranch',
       repo: REPO,
       params: { branch: BRANCH, source: 'main' },
@@ -1005,10 +1004,10 @@ async function runWorkflow() {
       action: 'createFile',
       repo: REPO,
       params: {
-        path: 'CHANGELOG.md',
+        path: 'docs/feature-x.md',
         branch: BRANCH,
         content: '<file body here>',
-        message: 'chore: changelog entry',
+        message: 'docs: describe feature X',
       },
     }))
 
