@@ -13,14 +13,14 @@
       "installedPath": ".agents/skills/choosing-swarm-patterns/SKILL.md"
     },
     "@agent-relay/writing-agent-relay-workflows#codex": {
-      "version": "1.6.16",
-      "resolved": "https://registry.prpm.dev/api/v1/packages/%40agent-relay%2Fwriting-agent-relay-workflows/1.6.16.tar.gz",
-      "integrity": "sha256-e43b6e27bf81fef0185ef9cd22297b380c2980b0dd38438ce0f086fd4ab0ad4b",
+      "version": "2.0.0",
+      "resolved": "https://registry.prpm.dev/api/v1/packages/%40agent-relay%2Fwriting-agent-relay-workflows/2.0.0.tar.gz",
+      "integrity": "sha256-8d4c6f7bf7953801c38b2fc521c2edfc7b6af588c8948703074fdcf01c9192e7",
       "format": "codex",
       "subtype": "skill",
       "sourceFormat": "claude",
       "sourceSubtype": "skill",
-      "installedPath": ".agents/skills/writing-agent-relay-workflows/SKILL.md"
+      "installedPath": ".agents/skills/writing-agent-relay-workflows"
     },
     "@agent-workforce/trail-snippet#codex:AGENTS.md": {
       "version": "1.1.2",
@@ -75,14 +75,14 @@
       }
     },
     "@agent-relay/writing-agent-relay-workflows#claude": {
-      "version": "1.6.16",
-      "resolved": "https://registry.prpm.dev/api/v1/packages/%40agent-relay%2Fwriting-agent-relay-workflows/1.6.16.tar.gz",
-      "integrity": "sha256-e43b6e27bf81fef0185ef9cd22297b380c2980b0dd38438ce0f086fd4ab0ad4b",
+      "version": "2.0.0",
+      "resolved": "https://registry.prpm.dev/api/v1/packages/%40agent-relay%2Fwriting-agent-relay-workflows/2.0.0.tar.gz",
+      "integrity": "sha256-8d4c6f7bf7953801c38b2fc521c2edfc7b6af588c8948703074fdcf01c9192e7",
       "format": "claude",
       "subtype": "skill",
       "sourceFormat": "claude",
       "sourceSubtype": "skill",
-      "installedPath": ".claude/skills/writing-agent-relay-workflows/SKILL.md"
+      "installedPath": ".claude/skills/writing-agent-relay-workflows"
     },
     "@agent-relay/relay-80-100-workflow#claude": {
       "version": "1.0.8",
@@ -115,7 +115,7 @@
       "installedPath": ".agents/skills/review-fix-signoff-loop/SKILL.md"
     }
   },
-  "generated": "2026-06-01T15:00:54.000Z",
+  "generated": "2026-12-15T08:14:39.812Z",
   "collections": {
     "agent-relay-starter": {
       "name_slug": "agent-relay-starter",
